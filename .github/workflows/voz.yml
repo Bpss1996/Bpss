@@ -1,0 +1,29 @@
+name: Voz do Tico
+# Roda quando chega um pedido novo em narracao/pedido.json.
+# A chave fica em Settings > Secrets and variables > Actions, com o nome ELEVENLABS_API_KEY.
+on:
+  push:
+    branches: [tico-videos]
+    paths: ["narracao/pedido.json"]
+permissions:
+  contents: write
+concurrency: voz
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar ou gerar a voz
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 .github/scripts/voz.py
+      - name: Guardar o MP3
+        run: |
+          git config user.name "voz-do-tico"
+          git config user.email "actions@users.noreply.github.com"
+          git add narracao
+          git diff --cached --quiet && exit 0
+          git commit -m "Voz pronta"
+          git pull --rebase
+          git push
