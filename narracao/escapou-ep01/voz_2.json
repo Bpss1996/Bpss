@@ -1,0 +1,12 @@
+{
+ "voice_id": null,
+ "voice_name": null,
+ "model_id": "eleven_v4_exp_r39b_step3240",
+ "settings": {
+  "text_boost": false,
+  "internal_sampling_config": null,
+  "focus": null,
+  "similarity": 0.75,
+  "stability": 0.5
+ }
+}
