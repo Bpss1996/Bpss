@@ -1,1 +1,6 @@
-{"acao":"buscar","inicio":"[curious] Colher de pau na panela","saida":"ep10","max":2}
+{
+ "acao": "gerar",
+ "texto": "[worried] O avião está voando. E o piloto... está do lado de fora.\nO vidro da cabine soltou. Só as pernas ficaram dentro. Um comissário agarra.\nA tripulação acha que ele morreu. Mas ninguém solta. Por quê?\nA porta da cabine caiu em cima do painel. O avião desce rápido. Lá fora, dezessete graus negativos.\nO comissário não aguenta mais. Outro segura os tornozelos.\nSe soltarem, ele pode bater na asa. No motor. Na cauda. E aí o risco é de todos: oitenta e sete pessoas a bordo.\nVinte e dois minutos depois... rodas no chão.\n[serious] O vidro tinha sido trocado na véspera. Oitenta e quatro parafusos eram finos demais. A diferença? Menos que a grossura de um cartão.\n[relieved] E o piloto? Vivo. E ele diz: \"Quero comer.\"\nCinco meses depois, ele voltou a pilotar.",
+ "voice_id": "CstacWqMhJQlnfLPxRG4",
+ "saida": "escapou-ep03"
+}
