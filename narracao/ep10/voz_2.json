@@ -1,0 +1,12 @@
+{
+ "voice_id": null,
+ "voice_name": null,
+ "model_id": "eleven_v4",
+ "settings": {
+  "text_boost": false,
+  "similarity": 0.75,
+  "internal_sampling_config": null,
+  "focus": null,
+  "stability": 0.5
+ }
+}
