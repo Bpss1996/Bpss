@@ -1,6 +1,6 @@
 {
- "acao": "gerar",
- "texto": "[worried] Semanas perdido na Amazônia. Ele ouve uma motosserra. E ela para.\nO avião do Antônio caiu, a busca foi embora. Aquele som é a única chance.\nSó que está escurecendo. A vontade é correr. Mas ele para. No escuro, ele podia se perder de vez.\nEle passa a noite ali. De manhã... a motosserra. Só um instante. E ele anda. Com uns vinte e cinco quilos a menos.\n[relieved] À tarde, no meio do verde, uma lona. Cheia de castanha. E, do lado, um homem. A primeira pessoa em mais de um mês.\nEra o acampamento da dona Maria Jorge, de sessenta e sete anos. Ela dá leite quente com bolacha. E liga o rádio.\nDo outro lado, a filha dela procura a família do Antônio. E eles custam a acreditar.\nNo dia seguinte, o helicóptero chega. Ele volta pra casa. E diz que nunca mais voa pra garimpo.\n[serious] E a dona Maria só estava ali por causa de uma perda. O marido dela tinha morrido na pandemia. As dívidas cresceram. E ela teve que ir mais fundo, atrás de castanha.\nFoi a filha dela que disse pra família do Antônio: nós perdemos uma vida. E vocês ganharam uma.",
- "voice_id": "CstacWqMhJQlnfLPxRG4",
- "saida": "escapou-ep04-p2"
+ "acao": "buscar",
+ "inicio": "[curious] Por que o seu pudim sai assim",
+ "saida": "ep12",
+ "max": 2
 }
