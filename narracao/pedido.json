@@ -1,1 +1,6 @@
-{"acao":"buscar","inicio":"[curious] Seu feijão azedou","saida":"ep11","max":2}
+{
+ "acao": "gerar",
+ "texto": "[worried] Ele passou trinta e seis dias sozinho na Amazônia. Quase sem comida. E foi olhando os macacos... que ele achou o que comer.\nO avião dele caiu. A busca passou por cima. E foi embora.\nJaneiro de 2021, interior do Pará. O Antônio leva diesel pra um garimpo ilegal. E o motor... para.\nEle mira umas palmeiras. O avião rasga as árvores e bate. Ele está vivo! Pega a mochila e sai. Logo depois, o avião pega fogo.\nEle espera ali perto. A busca vem. Ele grita, acena. Só que, lá de cima, só dá pra ver árvore. E os aviões param de vir.\nNo oitavo dia, ele sai andando. Sem sinal, sem mapa. A bússola é o sol.\nO pão acaba. Três dias sem comer. Aí ele vê os macacos, com uma frutinha rosa. Ele arrisca.\nÀ noite, dorme no alto. Porque é perto da água que a onça caça.\n[tense] Semanas assim. Até que, no meio do nada, ele escuta... uma motosserra.\n[excited] Tem gente ali! Ele para. Escuta. E o som... some.",
+ "voice_id": "CstacWqMhJQlnfLPxRG4",
+ "saida": "escapou-ep04-p1"
+}
